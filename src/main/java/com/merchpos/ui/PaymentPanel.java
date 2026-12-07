@@ -6,6 +6,7 @@ import java.awt.GridBagLayout;
 import java.awt.Insets;
 import java.text.NumberFormat;
 import java.util.Locale;
+import java.util.function.LongConsumer;
 
 import javax.swing.BorderFactory;
 import javax.swing.JButton;
@@ -23,6 +24,7 @@ public class PaymentPanel extends JPanel {
     private final JLabel totalLabel;
     private final JTextField paymentField;
     private final JLabel changeLabel;
+    private LongConsumer onPaymentSuccess;
 
     public PaymentPanel(Cart cart) {
         this.cart = cart;
@@ -35,6 +37,10 @@ public class PaymentPanel extends JPanel {
 
         cart.addListener(this::refreshTotal);
         refreshTotal();
+    }
+
+    public void setOnPaymentSuccess(LongConsumer onPaymentSuccess) {
+        this.onPaymentSuccess = onPaymentSuccess;
     }
 
     private void buildLayout() {
@@ -156,6 +162,14 @@ public class PaymentPanel extends JPanel {
                 "Struk Pembayaran",
                 JOptionPane.INFORMATION_MESSAGE
         );
+
+        if (onPaymentSuccess != null) {
+            onPaymentSuccess.accept(paid);
+        }
+
+        cart.clear();
+        paymentField.setText("");
+        changeLabel.setText("Rp0");
     }
 
     private void showWarning(String message) {
