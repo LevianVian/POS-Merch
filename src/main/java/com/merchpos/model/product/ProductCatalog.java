@@ -31,7 +31,7 @@ public class ProductCatalog {
     }
 
     public List<Product> filterByCategory(String category) {
-        if (category.equals("All")) return productList;
+        if (category.equals("All") || category.equals("Semua")) return productList;
         List<Product> filtered = new ArrayList<>();
         for (Product p : productList) {
             if (category.equals("Doll Keychain") && p instanceof DollKeychain) filtered.add(p);
