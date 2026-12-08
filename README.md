@@ -1,38 +1,39 @@
-POS-Merch
+# POS-Merch
 
 POS-Merch is a Java-based Point of Sale (POS) desktop application designed for managing merchandise sales. Built using Maven and structured around Object-Oriented Programming (OOP) principles, the system handles product catalogs, shopping cart management, payment processing, and transaction history tracking.
 
-Project Structure
+## Project Structure
 
+```text
 POS-Merch/
 ├── .github/
 ├── src/
-│   ├── main/
-│   │   └── java/
-│   │       └── com/
-│   │           └── merchpos/
-│   │               ├── model/
-│   │               │   ├── cart/
-│   │               │   │   ├── Cart.java
-│   │               │   │   └── CartItem.java
-│   │               │   ├── product/
-│   │               │   │   ├── DollKeychain.java
-│   │               │   │   ├── Product.java
-│   │               │   │   ├── ProductCatalog.java
-│   │               │   │   ├── StickersPack.java
-│   │               │   │   ├── ToteBag.java
-│   │               │   │   ├── TShirt.java
-│   │               │   │   └── Tumbler.java
-│   │               │   └── transaction/
-│   │               │       ├── Transaction.java
-│   │               │       ├── TransactionHistory.java
-│   │               │       └── TransactionService.java
-│   │               ├── ui/
-│   │               │   ├── CartPanel.java
-│   │               │   ├── PaymentPanel.java
-│   │               │   ├── ProductPanel.java
-│   │               │   └── TransactionPanel.java
-│   │               └── Main.java
+│   └── main/
+│       └── java/
+│           └── com/
+│               └── merchpos/
+│                   ├── model/
+│                   │   ├── cart/
+│                   │   │   ├── Cart.java
+│                   │   │   └── CartItem.java
+│                   │   ├── product/
+│                   │   │   ├── DollKeychain.java
+│                   │   │   ├── Product.java
+│                   │   │   ├── ProductCatalog.java
+│                   │   │   ├── StickersPack.java
+│                   │   │   ├── ToteBag.java
+│                   │   │   ├── TShirt.java
+│                   │   │   └── Tumbler.java
+│                   │   └── transaction/
+│                   │       ├── Transaction.java
+│                   │       ├── TransactionHistory.java
+│                   │       └── TransactionService.java
+│                   └── ui/
+│                       ├── CartPanel.java
+│                       ├── PaymentPanel.java
+│                       ├── ProductPanel.java
+│                       └── TransactionPanel.java
+│                   └── Main.java
 │   └── test/
 │       └── java/
 │           └── com/
